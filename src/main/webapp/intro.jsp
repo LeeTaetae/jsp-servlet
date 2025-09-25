@@ -1,0 +1,30 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	
+	<%-- <%
+		for(int i = 0; i < 10; i++) {
+	%>
+			<h1>안녕!</h1>
+	<%
+		}
+	%> --%>
+	
+	<form action="home" method="post" >
+		<input name='memberName' placeholder="이름을 입력하세요.">
+		<input name='memberAge' placeholder="나이를 입력하세요.">
+		<button>전송</button>
+	</form>
+	
+	
+	
+	
+	
+</body>
+</html>
